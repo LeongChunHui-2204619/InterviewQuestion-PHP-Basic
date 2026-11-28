@@ -93,10 +93,13 @@ d. delete all employee with employee_no 1000 job title, with effective date of 2
 
 ### Interface
 
+<img width="770" height="655" alt="Screenshot 2026-11-28 114217" src="https://github.com/user-attachments/assets/a72fa331-f5b8-4433-b5d5-af502b73f7c4" />
 
+<img width="707" height="684" alt="Screenshot 2026-11-28 114201" src="https://github.com/user-attachments/assets/9f4e3903-616d-4d62-b552-783f95be103d" />
 
 ### Error Message
 
+<img width="643" height="590" alt="Screenshot 2026-11-28 114255" src="https://github.com/user-attachments/assets/0ee7cfbd-fe5f-4a10-a318-9429c22b8440" />
 
 
 
