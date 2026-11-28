@@ -86,3 +86,17 @@ b. list out the employee name, employee no, effective date, job title.
 c. list out the employee name, employee no, **latest job title**
 
 d. delete all employee with employee_no 1000 job title, with effective date of 2020-01-01
+
+
+## Interface & Error Screenshots
+
+
+### Interface
+
+
+
+### Error Message
+
+
+
+
