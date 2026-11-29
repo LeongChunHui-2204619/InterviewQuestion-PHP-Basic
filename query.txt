@@ -1,0 +1,30 @@
+a.
+UPDATE employee_job_table ej
+JOIN employee_profile_table ep ON ep.employee_id=ej.employee_id
+SET ej.job_id=4 , ej.effective_date= '2020-01-01'
+WHERE employee_no=1002;
+
+
+b.
+SELECT ep.employee_name, ep.employee_no,ej.effective_date,jp.job_name
+FROM employee_profile_table ep
+JOIN employee_job_table ej  ON ej.employee_id=ep.employee_id
+JOIN job_profile_table jp ON jp.job_id=ej.job_id;
+
+c.
+SELECT ep.employee_name,ep.employee_no,jp.job_name AS latest_job_title
+FROM employee_profile_table ep
+JOIN employee_job_table ej ON ep.employee_id = ej.employee_id
+JOIN job_profile_table jp ON ej.job_id = jp.job_id
+WHERE (ej.employee_id, ej.effective_date) IN (
+    SELECT employee_id, MAX(effective_date)
+    FROM employee_job_table
+    GROUP BY employee_id
+);
+
+
+d.
+DELETE ej
+FROM employee_job_table ej
+JOIN employee_profile_table ep ON ep.employee_id = ej.employee_id
+WHERE ep.employee_no = 1000 AND ej.effective_date = '2020-01-01';
